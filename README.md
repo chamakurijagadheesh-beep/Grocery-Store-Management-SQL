@@ -1,6 +1,6 @@
 # Grocery Store Management System — SQL & Business Analysis
 
-**Author:** Jagadheesh C. Chamakuri  
+**Author:** Jagadheesh C  
 **Email:** [chamakurijagadheesh@gmail.com](mailto:chamakurijagadheesh@gmail.com)  
 **Database:** MySQL 8.0+  
 **Project type:** Personal SQL project  
@@ -175,7 +175,7 @@ The script is organized into customer insights, product performance, sales and o
 
 ## Author
 
-**Jagadheesh Chamakuri**  
+**Jagadheesh C**  
 Email: [chamakurijagadheesh@gmail.com](mailto:chamakurijagadheesh@gmail.com)
 
 ---
